@@ -1,0 +1,7 @@
+.env
+__pycache__
+__pycache__/handwriting.cpython-312.pyc
+__pycache__/stats.cpython-312.pyc
+venv
+settings.pkl
+stats.db
